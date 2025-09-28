@@ -1,0 +1,13 @@
+# Node/React
+node_modules/
+build/
+dist/
+.env
+
+# Firebase
+.firebase/
+firestore-debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
